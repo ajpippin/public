@@ -9,5 +9,5 @@ pull = git pull origin
 st = git status
 
 
-[go-tools]
-checkout = git clone git@bitbucket.org:ajpippin/go-tools.git go-tools
+[tools]
+checkout = git clone git@bitbucket.org:ajpippin/public-tools.git tools
