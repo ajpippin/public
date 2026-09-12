@@ -1,0 +1,13 @@
+## ~/Projects/Public/.mrconfig
+
+[DEFAULT]
+mylog = git log -n1
+heads = git show-ref --heads
+up = git fetch --prune && git pull
+update = git fetch --prune && git pull
+pull = git pull origin
+st = git status
+
+
+[go-tools]
+checkout = git clone git@bitbucket.org:ajpippin/go-tools.git go-tools
