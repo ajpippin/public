@@ -1,6 +1,11 @@
 ## ~/Projects/Public/.mrconfig
 
 [.]
+checkout = git clone --origin githubajpippin-gh:ajpippin/public.git .
 
 [tools]
-checkout = git clone git@bitbucket.org:ajpippin/public-tools.git tools
+checkout = git clone --origin github ajpippin-gh:ajpippin/public-tools.git tools
+
+
+[claude-dev-system]
+checkout = git clone --origin origin ajpippin-gh:mishanw/claude-dev-system.git claude-dev-system
