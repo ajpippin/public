@@ -1,7 +1,7 @@
 ## ~/Projects/Public/.mrconfig
 
 [.]
-checkout = git clone --origin githubajpippin-gh:ajpippin/public.git .
+checkout = git clone --origin github ajpippin-gh:ajpippin/public.git .
 
 [tools]
 checkout = git clone --origin github ajpippin-gh:ajpippin/public-tools.git tools
